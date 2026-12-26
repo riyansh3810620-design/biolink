@@ -1,35 +1,94 @@
 const LINKS = [
   {
-    label: "Telegram",
+    label: "Join Telegram Group - Guide",
     url: "https://t.me/+f1HG_Sojl8Y4NDZl",
     icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>`
+  },
+  {
+    label: "WhatsApp Group — Get Resources",
+    url: "https://chat.whatsapp.com/EljErc4tSP6Hj93JXLRpv9?s=cl&p=a&mlu=4&ilr=4&iam=2",
+    icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>`
   }
 ];
 
 const PRODUCTS = [
   {
     title: "1,000 Jungle Animals Coloring Prompts – Black & White + Full-Color Reference",
-    price: "₹460.63",
+    price: "$2.99",
     image: "images/product-1.jpg",
     url: "https://raushan32.gumroad.com/l/1000JungleAnimalsColoringPrompts"
   },
   {
     title: "1,000 Cute Baby Animals AI Coloring Book Prompts",
-    price: "₹460.63+",
+    price: "$2.99",
     image: "images/product-2.jpg",
     url: "https://raushan32.gumroad.com/l/1000CuteBabyAnimalsAIColoringBookPrompts"
   },
   {
     title: "1000+ high-demand low-competition Amazon KDP niche ideas",
-    price: "₹92.31+",
+    price: "$1.99",
     image: "images/product-3.jpg",
     url: "https://raushan32.gumroad.com/l/1000KDPNicheIdeas"
   },
   {
     title: "Create 1000 Amazing Coloring Page Designs with AI",
-    price: "₹461.55+",
+    price: "$2.99",
     image: "images/product-4.jpg",
     url: "https://raushan32.gumroad.com/l/500-ai-coloring-prompts"
+  },
+  {
+    title: "1000 Kawaii Everyday and Objects Coloring Page Prompts – 2000 AI Prompts",
+    price: "$2.99",
+    image: "https://public-files.gumroad.com/tw2kaf3g2463xp62ij2diywcktmw",
+    url: "https://raushan32.gumroad.com/l/1000KawaiiEverydayandObjectsColoringPagePrompts"
+  },
+  {
+    title: "1000 Kawaii Desserts Coloring Page Prompts – 2000 AI Prompts",
+    price: "$2.99",
+    image: "https://public-files.gumroad.com/d6dtrltvewby8myqe9ceopou4g0j",
+    url: "https://raushan32.gumroad.com/l/1000KawaiiDessertsColoringPagePrompts"
+  },
+  {
+    title: "1000 Kawaii Christmas Coloring Page Prompts – 2000 AI Prompts",
+    price: "$2.99",
+    image: "https://public-files.gumroad.com/hysgs7uy90395koh9urhlsaxcow5",
+    url: "https://raushan32.gumroad.com/l/1000KawaiiChristmasColoringPagePrompts"
+  },
+  {
+    title: "1000 Kawaii Animals Coloring Page Prompts – 2000 AI Prompts",
+    price: "$2.99",
+    image: "https://public-files.gumroad.com/nf0zojyjv3f4gahveyicjklexa1j",
+    url: "https://raushan32.gumroad.com/l/1000KawaiiAnimalsColoringPagePrompts2000AIPrompts"
+  },
+  {
+    title: "1000 Kawaii Food Coloring Page Prompts – 2000 AI Prompts",
+    price: "$2.99",
+    image: "https://public-files.gumroad.com/3e1z4fa03v8qks9i2lpzao9ejmyy",
+    url: "https://raushan32.gumroad.com/l/1000KawaiiFoodColoringPagePrompts2000AIPrompts"
+  },
+  {
+    title: "1,000 Look, Learn & Color AI Prompts – Ultimate Children's Coloring Book Creation Bundle",
+    price: "$2.99",
+    image: "https://public-files.gumroad.com/3yn309ia1snuxl8r5dapjzg7g60e",
+    url: "https://raushan32.gumroad.com/l/1000LookLearnColorAIPrompts"
+  },
+  {
+    title: "1,000 Cute Baby Characters Coloring Page Prompts – 2,000 Copy-Ready AI Prompts",
+    price: "$2.99",
+    image: "https://public-files.gumroad.com/6w256ml4j80iguicizp9zkpur6q1",
+    url: "https://raushan32.gumroad.com/l/1000CuteBabyCharactersColoringPagePrompts"
+  },
+  {
+    title: "1,000 Birds of the World Coloring Page Prompts – 2,000 Copy-Ready AI Prompts",
+    price: "$2.99",
+    image: "https://public-files.gumroad.com/i5vvsl5v3edvd7azi1mvryxyaken",
+    url: "https://raushan32.gumroad.com/l/1000BirdsoftheWorldColoringPagePrompts"
+  },
+  {
+    title: "1,000 Butterflies & Insects Coloring Page Prompts – 2,000 Copy-Ready AI Prompts",
+    price: "$2.99",
+    image: "https://public-files.gumroad.com/mr5l27a6e9nx7iybq0auulritqrg",
+    url: "https://raushan32.gumroad.com/l/1000ButterfliesInsectsColoringPagePrompts"
   }
 ];
 
@@ -63,7 +122,7 @@ function renderProducts() {
   PRODUCTS.forEach((product, index) => {
     const card = document.createElement("a");
     card.className = "product-card";
-    card.style.animationDelay = `${(index + 1) * 70}ms`;
+    card.style.animationDelay = `${Math.min(index + 1, 9) * 55}ms`;
     card.href = product.url;
     card.target = "_blank";
     card.rel = "noopener noreferrer";
