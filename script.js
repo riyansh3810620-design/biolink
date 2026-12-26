@@ -1,7 +1,7 @@
 const LINKS = [
   {
     label: "Join Telegram Group - Guides & Resources",
-    url: "https://cosmofeed.com/vig/6aec1aae67295700079dd6ba",
+    url: "https://t.me/+f1HG_Sojl8Y4NDZl",
     icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>`
   }
 ];
