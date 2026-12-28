@@ -32,7 +32,7 @@ const PRODUCTS = [
   },
   {
     title: "Create 1000 Amazing Coloring Page Designs with AI",
-    price: "$2.99",
+    price: "$9.99",
     image: "images/product-4.jpg",
     url: "https://raushan32.gumroad.com/l/500-ai-coloring-prompts"
   },
