@@ -89,6 +89,18 @@ const PRODUCTS = [
     price: "$2.99",
     image: "https://public-files.gumroad.com/mr5l27a6e9nx7iybq0auulritqrg",
     url: "https://raushan32.gumroad.com/l/1000ButterfliesInsectsColoringPagePrompts"
+  },
+  {
+    title: "1000 Triceratops World Coloring Page Prompts – 1000 AI Prompts (500 B&W + 500 Colored)",
+    price: "$2.99",
+    image: "images/product-5.jpg",
+    url: "https://raushan32.gumroad.com/" // TODO: replace with direct product URL
+  },
+  {
+    title: "T-Rex Adventures Coloring Page Prompts – 1000 AI Prompts (500 B&W + 500 Colored)",
+    price: "$2.99",
+    image: "images/product-6.jpg",
+    url: "https://raushan32.gumroad.com/" // TODO: replace with direct product URL
   }
 ];
 
