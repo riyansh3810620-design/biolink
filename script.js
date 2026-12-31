@@ -122,10 +122,12 @@ const linksContainer = document.getElementById("links-list");
 const productsGrid = document.getElementById("products-grid");
 
 function renderLinks() {
+  const fragment = document.createDocumentFragment();
+
   LINKS.forEach((item, index) => {
     const anchor = document.createElement("a");
     anchor.className = "link-card";
-    anchor.style.animationDelay = `${index * 60}ms`;
+    anchor.style.animationDelay = `${index * 40}ms`;
     anchor.href = item.url;
     anchor.target = "_blank";
     anchor.rel = "noopener noreferrer";
@@ -137,22 +139,26 @@ function renderLinks() {
     `;
     anchor.querySelector(".link-label").textContent = item.label;
 
-    linksContainer.appendChild(anchor);
+    fragment.appendChild(anchor);
   });
+
+  linksContainer.appendChild(fragment);
 }
 
 function renderProducts() {
+  const fragment = document.createDocumentFragment();
+
   PRODUCTS.forEach((product, index) => {
     const card = document.createElement("a");
     card.className = "product-card";
-    card.style.animationDelay = `${Math.min(index + 1, 9) * 55}ms`;
+    card.style.animationDelay = `${Math.min(index + 1, 5) * 35}ms`;
     card.href = product.url;
     card.target = "_blank";
     card.rel = "noopener noreferrer";
 
     card.innerHTML = `
       <div class="product-thumb">
-        <img class="product-image" loading="lazy" />
+        <img class="product-image" width="420" height="420" decoding="async" />
       </div>
       <div class="product-info">
         <h2 class="product-title"></h2>
@@ -164,14 +170,17 @@ function renderProducts() {
     `;
 
     const img = card.querySelector(".product-image");
+    img.loading = index < 4 ? "eager" : "lazy";
     img.src = product.image;
     img.alt = product.title;
 
     card.querySelector(".product-title").textContent = product.title;
     card.querySelector(".product-price").textContent = product.price;
 
-    productsGrid.appendChild(card);
+    fragment.appendChild(card);
   });
+
+  productsGrid.appendChild(fragment);
 }
 
 renderLinks();
