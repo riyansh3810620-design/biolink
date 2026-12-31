@@ -24,96 +24,112 @@ const LINKS = [
 const PRODUCTS = [
   {
     title: "100 KDP Full-Wrap Cover Design Prompts – Front, Spine & Back",
+    originalPrice: "$12.99",
     price: "$4.99",
     image: "images/product-7.jpg",
     url: "https://raushan32.gumroad.com/l/100KDPFull-WrapCoverDesignPrompts"
   },
   {
     title: "1,000 Jungle Animals Coloring Prompts – Black & White + Full-Color Reference",
+    originalPrice: "$9.99",
     price: "$2.99",
     image: "images/product-1.jpg",
     url: "https://raushan32.gumroad.com/l/1000JungleAnimalsColoringPrompts"
   },
   {
     title: "1,000 Cute Baby Animals AI Coloring Book Prompts",
+    originalPrice: "$9.99",
     price: "$2.99",
     image: "images/product-2.jpg",
     url: "https://raushan32.gumroad.com/l/1000CuteBabyAnimalsAIColoringBookPrompts"
   },
   {
     title: "1000+ high-demand low-competition Amazon KDP niche ideas",
-    price: "$1.99",
+    originalPrice: "$9.99",
+    price: "$2.99",
     image: "images/product-3.jpg",
     url: "https://raushan32.gumroad.com/l/1000KDPNicheIdeas"
   },
   {
     title: "Create 1000 Amazing Coloring Page Designs with AI",
+    originalPrice: "$19.99",
     price: "$9.99",
     image: "images/product-4.jpg",
     url: "https://raushan32.gumroad.com/l/500-ai-coloring-prompts"
   },
   {
     title: "1000 Kawaii Everyday and Objects Coloring Page Prompts – 2000 AI Prompts",
+    originalPrice: "$9.99",
     price: "$2.99",
     image: "https://public-files.gumroad.com/tw2kaf3g2463xp62ij2diywcktmw",
     url: "https://raushan32.gumroad.com/l/1000KawaiiEverydayandObjectsColoringPagePrompts"
   },
   {
     title: "1000 Kawaii Desserts Coloring Page Prompts – 2000 AI Prompts",
+    originalPrice: "$9.99",
     price: "$2.99",
     image: "https://public-files.gumroad.com/d6dtrltvewby8myqe9ceopou4g0j",
     url: "https://raushan32.gumroad.com/l/1000KawaiiDessertsColoringPagePrompts"
   },
   {
     title: "1000 Kawaii Christmas Coloring Page Prompts – 2000 AI Prompts",
+    originalPrice: "$9.99",
     price: "$2.99",
     image: "https://public-files.gumroad.com/hysgs7uy90395koh9urhlsaxcow5",
     url: "https://raushan32.gumroad.com/l/1000KawaiiChristmasColoringPagePrompts"
   },
   {
     title: "1000 Kawaii Animals Coloring Page Prompts – 2000 AI Prompts",
+    originalPrice: "$9.99",
     price: "$2.99",
     image: "https://public-files.gumroad.com/nf0zojyjv3f4gahveyicjklexa1j",
     url: "https://raushan32.gumroad.com/l/1000KawaiiAnimalsColoringPagePrompts2000AIPrompts"
   },
   {
     title: "1000 Kawaii Food Coloring Page Prompts – 2000 AI Prompts",
+    originalPrice: "$9.99",
     price: "$2.99",
     image: "https://public-files.gumroad.com/3e1z4fa03v8qks9i2lpzao9ejmyy",
     url: "https://raushan32.gumroad.com/l/1000KawaiiFoodColoringPagePrompts2000AIPrompts"
   },
   {
     title: "1,000 Look, Learn & Color AI Prompts – Ultimate Children's Coloring Book Creation Bundle",
+    originalPrice: "$9.99",
     price: "$2.99",
     image: "https://public-files.gumroad.com/3yn309ia1snuxl8r5dapjzg7g60e",
     url: "https://raushan32.gumroad.com/l/1000LookLearnColorAIPrompts"
   },
   {
     title: "1,000 Cute Baby Characters Coloring Page Prompts – 2,000 Copy-Ready AI Prompts",
+    originalPrice: "$9.99",
     price: "$2.99",
     image: "https://public-files.gumroad.com/6w256ml4j80iguicizp9zkpur6q1",
     url: "https://raushan32.gumroad.com/l/1000CuteBabyCharactersColoringPagePrompts"
   },
   {
     title: "1,000 Birds of the World Coloring Page Prompts – 2,000 Copy-Ready AI Prompts",
+    originalPrice: "$9.99",
     price: "$2.99",
     image: "https://public-files.gumroad.com/i5vvsl5v3edvd7azi1mvryxyaken",
     url: "https://raushan32.gumroad.com/l/1000BirdsoftheWorldColoringPagePrompts"
   },
   {
     title: "1,000 Butterflies & Insects Coloring Page Prompts – 2,000 Copy-Ready AI Prompts",
+    originalPrice: "$9.99",
     price: "$2.99",
     image: "https://public-files.gumroad.com/mr5l27a6e9nx7iybq0auulritqrg",
     url: "https://raushan32.gumroad.com/l/1000ButterfliesInsectsColoringPagePrompts"
   },
   {
     title: "1000 Triceratops World Coloring Page Prompts – 1000 AI Prompts (500 B&W + 500 Colored)",
+    originalPrice: "$9.99",
     price: "$2.99",
     image: "images/product-5.jpg",
     url: "https://raushan32.gumroad.com/" // TODO: replace with direct product URL
   },
   {
     title: "T-Rex Adventures Coloring Page Prompts – 1000 AI Prompts (500 B&W + 500 Colored)",
+    originalPrice: "$9.99",
     price: "$2.99",
     image: "images/product-6.jpg",
     url: "https://raushan32.gumroad.com/" // TODO: replace with direct product URL
@@ -125,6 +141,13 @@ const SMALL_ARROW_ICON = `<svg width="14" height="14" viewBox="0 0 24 24" fill="
 
 const linksContainer = document.getElementById("links-list");
 const productsGrid = document.getElementById("products-grid");
+
+function getDiscountPercent(originalPrice, discountPrice) {
+  const original = parseFloat(String(originalPrice).replace(/[^0-9.]/g, ""));
+  const discount = parseFloat(String(discountPrice).replace(/[^0-9.]/g, ""));
+  if (!original || !discount || original <= discount) return 0;
+  return Math.round(((original - discount) / original) * 100);
+}
 
 function renderLinks() {
   const fragment = document.createDocumentFragment();
@@ -161,14 +184,23 @@ function renderProducts() {
     card.target = "_blank";
     card.rel = "noopener noreferrer";
 
+    const discountPercent = getDiscountPercent(product.originalPrice, product.price);
+    const badgeHtml = discountPercent > 0
+      ? `<span class="discount-badge">${discountPercent}% OFF</span>`
+      : "";
+
     card.innerHTML = `
       <div class="product-thumb">
+        ${badgeHtml}
         <img class="product-image" width="420" height="420" decoding="async" />
       </div>
       <div class="product-info">
         <h2 class="product-title"></h2>
         <div class="product-footer">
-          <span class="product-price"></span>
+          <div class="price-group">
+            <span class="product-price"></span>
+            <s class="product-original-price"></s>
+          </div>
           <span class="product-cta">View ${SMALL_ARROW_ICON}</span>
         </div>
       </div>
@@ -181,6 +213,7 @@ function renderProducts() {
 
     card.querySelector(".product-title").textContent = product.title;
     card.querySelector(".product-price").textContent = product.price;
+    card.querySelector(".product-original-price").textContent = product.originalPrice || "";
 
     fragment.appendChild(card);
   });
