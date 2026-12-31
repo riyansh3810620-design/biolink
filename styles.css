@@ -309,12 +309,31 @@ body {
 
 @media (max-width: 480px) {
   body {
-    padding: 36px 16px 48px;
+    padding: 32px 12px 48px;
   }
 
   .products-grid {
-    grid-template-columns: 1fr;
-    gap: 14px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .product-info {
+    padding: 10px 10px 12px;
+    gap: 8px;
+  }
+
+  .product-title {
+    font-size: 0.82rem;
+    line-height: 1.35;
+  }
+
+  .product-price {
+    padding: 3px 8px;
+    font-size: 0.76rem;
+  }
+
+  .product-cta {
+    font-size: 0.74rem;
   }
 }
 

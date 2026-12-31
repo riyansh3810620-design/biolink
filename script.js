@@ -18,6 +18,12 @@ const LINKS = [
 
 const PRODUCTS = [
   {
+    title: "100 KDP Full-Wrap Cover Design Prompts – Front, Spine & Back",
+    price: "$4.99",
+    image: "images/product-7.jpg",
+    url: "https://raushan32.gumroad.com/l/100KDPFull-WrapCoverDesignPrompts"
+  },
+  {
     title: "1,000 Jungle Animals Coloring Prompts – Black & White + Full-Color Reference",
     price: "$2.99",
     image: "images/product-1.jpg",
